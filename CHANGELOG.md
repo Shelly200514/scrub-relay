@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5.0-midterm — 2026-12-30
+
+- Archive the current Unitree G1 head-camera A/B/C dual-window demo and launchers, with interactive instrument selection, slot shuffle, inference overlays and voting.
+- Retain the existing raw-score display switch and kinematic pick/return or head-shake animation. No physical grasp or clinical validation claim.
+- Desktop self-test verified the 071 pick/return and unconfirmed 063 head-shake on 2026-12-30.
+- Source only; assets, trained weights, individual datasets, local paths and temporary outputs are not uploaded. Scheme D is not included.
+
 ## v0.4.0 — 2026-12-25
 
 - Completed all four formal fine-tuning runs (two 50-epoch detectors and two 30-epoch classifiers), followed by one frozen 450-frame held-out comparison.

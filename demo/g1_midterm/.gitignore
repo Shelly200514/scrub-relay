@@ -1,0 +1,7 @@
+.deps/
+.yolo/
+runtime/
+work/
+交付/
+*.mp4
+*.deb

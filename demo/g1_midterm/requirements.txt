@@ -1,0 +1,14 @@
+# Python 3.12 · Linux x86_64. Local PyTorch can use a CPU or CUDA build.
+numpy==2.5.5
+mujoco==4.2.0
+mink==1.5.0
+quadprog==0.1.14
+qpsolvers==4.14.0
+scipy==1.18.1
+opencv-python==5.1.0.95
+torch==2.11.0
+torchvision==0.26.0
+timm==1.0.32
+Pillow==13.0.0
+ultralytics==8.4.254
+PySide6-Essentials==6.12.1

@@ -1,4 +1,6 @@
-# ScrubRelay · v0.4.0 正式视觉实验
+# ScrubRelay · v0.5.0-midterm
+
+**最新中检演示：** [Unitree G1 双窗口实时识别与拾取动画](demo/g1_midterm/README.md)。保留 A/B/C 原有视觉实验，不含尚未实施的方案 D。
 
 面向医疗辅助机器人的手术器械视觉感知与对照实验。为期三周的本科综合课设，均为仿真，不用于临床操作。旧版 G1 演示见 [Alpha 文档](docs/ALPHA.md) 与原 [Release](https://github.com/Shelly200514/scrub-relay/releases/tag/v0.1.0-alpha)，不代表真实物理抓取。
 
